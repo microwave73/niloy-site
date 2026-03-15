@@ -1,0 +1,84 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+text-align: center;
+margin: 0;
+padding: 0;}
+/* Top profile section */
+.top-profile{
+display: flex;
+justify-content: center;
+gap: 40px;
+margin-bottom: 40px;
+}
+
+}
+/* Card design */
+.card{
+    width: 250px;
+    padding: 250px;
+    background:  rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2)
+    transition: transform 0.3s ease;
+}
+.card:hover{
+     transform: translateY(-5px);
+}
+/* Circular images */
+.card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+/* Text styles */
+.intro {
+    color: white;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+h2 {
+    color: gold;
+    margin-bottom: 10px;
+}
+
+h1 {
+    padding: 20px;
+    color: gold;
+    border: 2px solid gold;
+    margin: 0;
+}
+
+/* Central text */
+.central {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    color: gold;
+    border: 2px solid gold;
+    margin: 20px auto;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+/* Video styling */
+video {
+    height: 250px;
+    width: 250px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* Footer link */
+pre a {
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+pre a:hover {
+    text-decoration: underline;
+}
+
